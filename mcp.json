@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "acquill-new-zealand-tax": {
+      "type": "streamable-http",
+      "url": "https://tax-nz.acquill.com/mcp"
+    }
+  }
+}

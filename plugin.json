@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "acquill-new-zealand-tax",
+  "displayName": "Acquill New Zealand Tax",
+  "version": "1.0.0",
+  "description": "New Zealand tax research: Inland Revenue rulings, statements, guidance and dated rates.",
+  "author": {
+    "name": "Acquill (Meralvox Inc.)",
+    "url": "https://acquill.com"
+  },
+  "homepage": "https://acquill.com/new-zealand-tax-connector",
+  "repository": "https://github.com/Etchedy/acquill-new-zealand-tax",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://tax-nz.acquill.com/privacy",
+  "termsOfServiceUrl": "https://tax-nz.acquill.com/terms",
+  "keywords": [
+    "tax",
+    "new-zealand",
+    "inland-revenue",
+    "gst",
+    "accounting",
+    "mcp"
+  ]
+}
