@@ -1,5 +1,7 @@
 # Acquill New Zealand Tax
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-etchedy-acquill-new-zealand-tax-19c7cae5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-etchedy-acquill-new-zealand-tax-19c7cae5)
+
 Search Inland Revenue's rulings, statements and guidance for New Zealand from Claude, ChatGPT or any other AI app that takes MCP connectors. It is free, needs no sign-in or API key, and has no monthly limit.
 
 Address: `https://tax-nz.acquill.com/mcp` (Streamable HTTP)
