@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.acquill.tax/new-zealand-tax",
   "title": "Acquill New Zealand Tax",
-  "description": "New Zealand tax research: Inland Revenue rulings, statements, guidance and dated rates.",
+  "description": "New Zealand tax research and calculators: Inland Revenue rulings, guidance and dated rates.",
   "repository": {
     "url": "https://github.com/Etchedy/acquill-new-zealand-tax",
     "source": "github"
   },
   "websiteUrl": "https://tax-nz.acquill.com",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",

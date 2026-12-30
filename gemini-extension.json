@@ -1,7 +1,7 @@
 {
   "name": "acquill-new-zealand-tax",
-  "version": "1.0.0",
-  "description": "New Zealand tax research: Inland Revenue rulings, statements, guidance and dated rates.",
+  "version": "1.1.0",
+  "description": "New Zealand tax research and calculators: Inland Revenue rulings, guidance and dated rates.",
   "mcpServers": {
     "acquill-new-zealand-tax": {
       "httpUrl": "https://tax-nz.acquill.com/mcp"
