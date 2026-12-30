@@ -1,0 +1,27 @@
+{
+  "name": "acquill-new-zealand-tax",
+  "displayName": "Acquill New Zealand Tax",
+  "version": "1.1.0",
+  "description": "New Zealand tax research and calculators: Inland Revenue rulings, guidance and dated rates.",
+  "author": {
+    "name": "Acquill",
+    "email": "hello@acquill.com"
+  },
+  "homepage": "https://acquill.com/new-zealand-tax-connector",
+  "repository": "https://github.com/Etchedy/acquill-new-zealand-tax",
+  "license": "MIT",
+  "keywords": [
+    "tax",
+    "new-zealand",
+    "inland-revenue",
+    "gst",
+    "accounting",
+    "mcp"
+  ],
+  "logo": "marketplace/logo.png",
+  "mcpServers": {
+    "acquill-new-zealand-tax": {
+      "url": "https://tax-nz.acquill.com/mcp"
+    }
+  }
+}
